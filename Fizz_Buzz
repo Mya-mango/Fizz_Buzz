@@ -1,0 +1,13 @@
+print("Welcome to FizzBuzz!")
+def fizzbuzz(num):
+    if num % 7 == 0 and num % 3 == 0:
+        print("FizzBuzz")
+    elif num % 3 == 0 :
+        print("Fizz")
+    elif num % 7 == 0:
+        print("Buzz")
+    else:
+        print(str(num))
+
+num = int(input())
+fizzbuzz(num)
